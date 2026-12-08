@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-mist font-sans text-ink antialiased; }
+  h1, h2, h3, h4 { @apply font-display tracking-tight; }
+  :focus-visible { outline: 3px solid #0F7C77; outline-offset: 2px; border-radius: 6px; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply bg-marigold text-ink hover:bg-marigold-dark; }
+  .btn-dark { @apply bg-ink text-white hover:bg-lagoon-dark; }
+  .btn-ghost { @apply border border-ink/25 text-ink hover:bg-white; }
+  .chip { @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3.5 py-1.5 text-sm font-medium text-ink-soft transition-colors hover:border-lagoon; }
+  .chip-on { @apply border-lagoon bg-lagoon text-white hover:border-lagoon; }
+  .field { @apply w-full rounded-xl border border-line bg-white px-3.5 py-2.5 text-sm outline-none transition-colors focus:border-lagoon; }
+  .label { @apply mb-1.5 block text-sm font-medium; }
+  .card { @apply rounded-2xl border border-line bg-white; }
+  .container-x { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+}
+
+/* Numbered map pins */
+.pin {
+  display: flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; border-radius: 9999px; color: #fff;
+  font: 700 12px/1 'Instrument Sans', sans-serif;
+  border: 2px solid #fff; box-shadow: 0 2px 6px rgba(18, 38, 63, 0.35);
+}
+.leaflet-container { font-family: 'Instrument Sans', sans-serif; }
