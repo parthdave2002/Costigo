@@ -29,7 +29,7 @@ function Navbar() {
   return (
     <header className="sticky top-0 z-[1000] border-b border-line bg-mist/90 backdrop-blur">
       <div className="container-x flex h-16 items-center justify-between">
-        <Link to="/" aria-label="Wayfare home" onClick={() => setOpen(false)}><Logo /></Link>
+        <Link to="/" aria-label="Costigo home" onClick={() => setOpen(false)}><Logo /></Link>
         <nav className="hidden items-center gap-1 md:flex" aria-label="Main">
           {visibleLinks.map((l) => <NavLink key={l.to} to={l.to} className={linkCls}>{l.label}</NavLink>)}
         </nav>

@@ -21,7 +21,7 @@ export default function Footer() {
       <div className="container-x py-12 sm:py-14">
         <div className="grid gap-10 lg:grid-cols-[1.5fr_0.7fr_0.9fr]">
           <div>
-            <Link to="/" aria-label="Wayfare home">
+            <Link to="/" aria-label="Costigo home">
               <Logo light />
             </Link>
             <p className="mt-5 max-w-md text-sm leading-6 text-white/70">
@@ -70,7 +70,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-sm text-white/55 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Wayfare. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Costigo. All rights reserved.</p>
           <p className="max-w-xl sm:text-right">
             Estimates are planning guides, not quotes. Check prices and opening times before you book.
           </p>

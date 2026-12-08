@@ -1,4 +1,4 @@
-# Wayfare: AI Travel Planner (web)
+# Costigo: AI Travel Planner (web)
 
 React 18, TypeScript, Redux Toolkit, Tailwind CSS, React Router, Leaflet (OpenStreetMap, no API key needed).
 

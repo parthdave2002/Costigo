@@ -6,7 +6,7 @@ export default function Logo({ light = false }: { light?: boolean }) {
         <circle cx="32" cy="32" r="17" fill="none" stroke={light ? '#12263F' : '#F5B335'} strokeWidth="4" />
         <path d="M40 24 L35 35 L24 40 L29 29 Z" fill={light ? '#12263F' : '#0F7C77'} />
       </svg>
-      <span className={`font-display text-xl font-extrabold ${light ? 'text-white' : 'text-ink'}`}>Wayfare</span>
+      <span className={`font-display text-xl font-extrabold ${light ? 'text-white' : 'text-ink'}`}>Costigo</span>
     </span>
   );
 }

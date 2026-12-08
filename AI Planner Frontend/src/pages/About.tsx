@@ -6,7 +6,7 @@ const storySections = [
     eyebrow: 'Our story',
     title: 'Planning trips should feel exciting, not exhausting.',
     description:
-      'Wayfare brings destinations, travel time, stays, activities and everyday budgets into one clear plan. We help travelers spend less time comparing tabs and more time looking forward to the journey.',
+      'Costigo brings destinations, travel time, stays, activities and everyday budgets into one clear plan. We help travelers spend less time comparing tabs and more time looking forward to the journey.',
     image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85',
     imageAlt: 'Traveler overlooking a scenic mountain landscape',
     accent: 'bg-marigold',
@@ -15,7 +15,7 @@ const storySections = [
     eyebrow: 'Our approach',
     title: 'Every plan starts with the way you want to travel.',
     description:
-      'Choose your pace, interests and budget. Wayfare then creates a practical itinerary with logical routes, balanced days and transparent estimates you can adjust as your plans change.',
+      'Choose your pace, interests and budget. Costigo then creates a practical itinerary with logical routes, balanced days and transparent estimates you can adjust as your plans change.',
     image: 'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=85',
     imageAlt: 'Open road through a scenic destination',
     accent: 'bg-lagoon',
@@ -50,7 +50,7 @@ export default function About() {
         <div className="absolute inset-0 bg-gradient-to-r from-ink/95 via-ink/65 to-ink/20" />
         <div className="container-x relative flex min-h-[520px] items-end py-14 sm:py-20">
           <div className="max-w-2xl text-white">
-            <p className="text-sm font-bold uppercase tracking-[0.18em] text-marigold">About Wayfare</p>
+            <p className="text-sm font-bold uppercase tracking-[0.18em] text-marigold">About Costigo</p>
             <h1 className="mt-4 text-5xl font-extrabold leading-[1.05] sm:text-6xl">Plan less. Experience more.</h1>
             <p className="mt-5 max-w-xl text-lg leading-8 text-white/80">
               We create thoughtful travel plans that feel personal, practical and ready to follow.

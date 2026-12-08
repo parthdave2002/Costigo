@@ -33,7 +33,7 @@ const trustStats = [
 
 const testimonials = [
   {
-    quote: 'Wayfare turned our scattered ideas into a trip that actually fit our budget. The day-by-day plan made everything feel easy.',
+    quote: 'Costigo turned our scattered ideas into a trip that actually fit our budget. The day-by-day plan made everything feel easy.',
     name: 'Priya Shah',
     trip: 'Goa getaway',
     initials: 'PS',
@@ -54,7 +54,7 @@ const testimonials = [
     accent: 'bg-marigold-tint text-ink',
   },
   {
-    quote: 'Planning family travel usually takes days. Wayfare gave us a sensible itinerary in minutes and kept the budget visible.',
+    quote: 'Planning family travel usually takes days. Costigo gave us a sensible itinerary in minutes and kept the budget visible.',
     name: 'Rahul Verma',
     trip: 'Kerala family trip',
     initials: 'RV',
@@ -187,8 +187,8 @@ export default function Home() {
                   <p className="text-sm leading-6 text-ink-soft">{destination.tagline}</p>
                   <div className="mt-4 flex items-center justify-between border-t border-line pt-4">
                     <div>
-                      <p className="text-xs text-ink-soft">Stay from</p>
-                      <p className="mt-0.5 font-bold text-ink">{lowestStay ? `₹${lowestStay.toLocaleString('en-IN')} / night` : 'Generated for your trip'}</p>
+                      {/* <p className="text-xs text-ink-soft">Stay from</p> */}
+                      <p className="mt-0.5 font-bold text-ink">{lowestStay ? `₹${lowestStay.toLocaleString('en-IN')} / night` : 'Generated trip'}</p>
                     </div>
                     <Link
                       to={`/plan?to=${destination.id}`}
@@ -207,7 +207,7 @@ export default function Home() {
       <section className="overflow-hidden bg-white py-16">
         <div className="container-x">
           <div className="mx-auto max-w-xl text-center">
-            <p className="text-sm font-bold uppercase tracking-[0.18em] text-lagoon-dark">How Wayfare works</p>
+            <p className="text-sm font-bold uppercase tracking-[0.18em] text-lagoon-dark">How Costigo works</p>
             <h2 className="mt-2 text-3xl font-extrabold sm:text-4xl">A complete trip in four simple steps</h2>
           </div>
           <ol className="relative mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
